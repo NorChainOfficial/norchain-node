@@ -88,6 +88,7 @@ fn duplicate_keys_are_rejected() {
 #[test]
 fn active_manifests_have_no_undecided_values() {
     for field in [
+        "nativeCurrency",
         "chainId",
         "genesisHash",
         "forks",

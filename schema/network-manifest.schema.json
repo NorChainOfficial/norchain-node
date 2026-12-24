@@ -37,14 +37,8 @@
       "$ref": "#/$defs/positiveInteger"
     },
     "nativeCurrency": {
-      "type": "object",
-      "additionalProperties": false,
-      "required": ["name", "symbol", "decimals"],
-      "properties": {
-        "name": { "type": "string", "minLength": 1, "maxLength": 32 },
-        "symbol": { "type": "string", "pattern": "^[A-Z][A-Z0-9]{1,10}$" },
-        "decimals": { "const": 18 }
-      }
+      "description": "The unit that the EVM counts balances and fees in. Every EVM network has one, even if it has no value.",
+      "oneOf": [{ "$ref": "#/$defs/nativeCurrency" }, { "type": "null" }]
     },
     "chainId": {
       "description": "EIP-155 chain ID.",
@@ -98,6 +92,16 @@
       "description": "Decimal string, because wei amounts can exceed the exact integer range of JSON readers.",
       "type": "string",
       "pattern": "^(0|[1-9][0-9]{0,37})$"
+    },
+    "nativeCurrency": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "symbol", "decimals"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1, "maxLength": 32 },
+        "symbol": { "type": "string", "pattern": "^[A-Z][A-Z0-9]{1,10}$" },
+        "decimals": { "const": 18 }
+      }
     },
     "fork": {
       "type": "object",

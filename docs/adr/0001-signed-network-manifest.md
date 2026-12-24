@@ -9,13 +9,16 @@ own copy of the network settings. [Legacy chain IDs](../legacy-chain-ids.md) lis
 the conflicts. A wallet with a wrong chain ID can produce signatures that are valid
 on somebody else's network.
 
+NorChain 2.0 starts fresh. It takes over no chain ID, coin, token or contract from
+NorChain 1.0, whose code is kept for reference only.
+
 The execution client and the consensus protocol are not chosen yet, so the
 definition of a network must not depend on either.
 
 ## Decision
 
 Each network has one JSON manifest in `networks/`. It holds the chain ID, genesis
-hash, fork schedule, fee model, system contracts and public endpoints. Node
+hash, native unit, fork schedule, fee model, system contracts and public endpoints. Node
 configuration and applications take these values from the manifest.
 
 **Undecided values.** An undecided value is `null`, and only a manifest with the
@@ -46,13 +49,14 @@ differs or cannot be read.
   hash does not cover them, so the node's own configuration must be generated from
   the manifest or tested against it.
 - An endpoint list is public. Private hosts do not belong in a manifest.
-- Existing TypeScript and mobile applications still use their own settings until they
-  adopt the manifest.
+- New applications must take their network settings from the manifest. NorChain 1.0
+  applications keep their own.
 
 ## Still to decide
 
-- The chain ID of each network, and whether NorChain 2.0 replaces or runs beside the
-  original network.
+- The chain ID of each network.
+- The native unit. The EVM needs one to count fees, even on a network without a coin of
+  value.
 - The genesis, forks and fee model, which follow from the choice of execution client
   and consensus.
 - Who holds the signing keys, how many must sign, and how keys are replaced. If their

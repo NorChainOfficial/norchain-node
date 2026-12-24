@@ -3,8 +3,8 @@ Core NorChain blockchain node software (consensus, networking, state).
 ## Network manifests
 
 [`networks/`](networks) holds one manifest for each NorChain network. It is the
-only place that defines the chain ID, genesis hash, fork schedule, fee model,
-system contracts and public endpoints of a network.
+only place that defines the chain ID, genesis hash, native unit, fork schedule,
+fee model, system contracts and public endpoints of a network.
 [The schema](schema/network-manifest.schema.json) describes the format, and
 [ADR 0001](docs/adr/0001-signed-network-manifest.md) explains the design.
 

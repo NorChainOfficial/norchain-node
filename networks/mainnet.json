@@ -4,7 +4,7 @@
   "displayName": "NorChain Mainnet",
   "status": "draft",
   "revision": 1,
-  "nativeCurrency": { "name": "NOR", "symbol": "NOR", "decimals": 18 },
+  "nativeCurrency": null,
   "chainId": null,
   "genesisHash": null,
   "forks": null,

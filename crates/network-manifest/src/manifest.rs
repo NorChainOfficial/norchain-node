@@ -18,7 +18,7 @@ pub struct Manifest {
     pub display_name: String,
     pub status: Status,
     pub revision: u64,
-    pub native_currency: NativeCurrency,
+    pub native_currency: Option<NativeCurrency>,
     pub chain_id: Option<u64>,
     pub genesis_hash: Option<String>,
     pub forks: Option<Vec<Fork>>,
@@ -205,6 +205,7 @@ fn check_rules(manifest: &Manifest) -> Result<(), ManifestError> {
 
 fn undecided_fields(manifest: &Manifest) -> Vec<&'static str> {
     [
+        ("nativeCurrency", manifest.native_currency.is_none()),
         ("chainId", manifest.chain_id.is_none()),
         ("genesisHash", manifest.genesis_hash.is_none()),
         ("forks", manifest.forks.is_none()),

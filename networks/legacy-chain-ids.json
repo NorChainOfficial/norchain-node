@@ -15,7 +15,7 @@
     "chainId": 65001,
     "usedFor": "Default in the NorChain 1.0 applications, API and wallets",
     "registeredTo": null,
-    "reason": "Reserved for the original NorChain 1.0 network until its state has been recovered and its future decided."
+    "reason": "NorChain 1.0 used it. NorChain 2.0 is a new network, and old wallets must not take it for the old one."
   },
   {
     "chainId": 7171,

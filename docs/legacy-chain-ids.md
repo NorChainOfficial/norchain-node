@@ -12,7 +12,7 @@ queried, so it does not show which ID the original network really uses.
 | --- | --- | --- | --- |
 | 8453 (`0x2105`) | norchain-master: README, agent settings, genesis, services and wallet-core specifications, as Mainnet | [Base](https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-8453.json) | Never use |
 | 84531 (`0x14a33`) | norchain-master: README and genesis specification, as Testnet | [Base Goerli Testnet](https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-84531.json) | Never use |
-| 65001 (`0xfde9`) | norchain-sdk: default in the API, explorer, exchange, NorStudio, landing page, wallets and Docker files | Not listed | Reserved for the original network |
+| 65001 (`0xfde9`) | norchain-sdk: default in the API, explorer, exchange, NorStudio, landing page, wallets and Docker files | Not listed | Never use |
 | 7171 (`0x1c03`) | norchain-sdk: `backup/wallets/README.md` and `EXTRACTION_GUIDE.md` | [Bitrock Mainnet](https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-7171.json) | Never use |
 | 885824 (`0xd8440`) | norchain-sdk: explorer `lib/chain-config.ts`, stats route, token list and wallet configuration | Not listed | Never use |
 
@@ -24,8 +24,8 @@ The registry was read on 2026-12-24.
   transaction signed for chain ID 8453 is valid on Base as well.
 - **65001 is the likely ID of the original network.** The explorer notes in
   `apps/explorer/docs/NEW_FEATURES_SUMMARY.md` record a move from 885824 to 65001.
-  Recovering the original network must confirm this. If NorChain 2.0 continues that
-  network, a reviewed change can remove 65001 from the list.
+  This is not confirmed. NorChain 2.0 is a new network and does not continue the original
+  one, so it needs an ID of its own.
 - **885824 belonged to BitcoinBR first**, according to the same notes. The explorer
   still mixes it with 65001.
 - One backup test, `backup/api-modules/wallet-tests/sdk-compatibility.spec.ts`, writes
@@ -36,5 +36,5 @@ The registry was read on 2026-12-24.
 ## What applications should do
 
 Applications must not carry their own chain ID. They should load the signed manifest and
-refuse a node that does not match it. The applications above still have the old values,
-and changing them is separate work.
+refuse a node that does not match it. The applications above are NorChain 1.0 code, which
+is kept for reference only.
