@@ -1,0 +1,32 @@
+[
+  {
+    "chainId": 8453,
+    "usedFor": "NorChain Mainnet in the norchain-master specifications",
+    "registeredTo": "Base",
+    "reason": "Belongs to a live public network. Signatures made for it could be replayed there."
+  },
+  {
+    "chainId": 84531,
+    "usedFor": "Nor Testnet in the norchain-master specifications",
+    "registeredTo": "Base Goerli Testnet",
+    "reason": "Registered to another network."
+  },
+  {
+    "chainId": 65001,
+    "usedFor": "Default in the NorChain 1.0 applications, API and wallets",
+    "registeredTo": null,
+    "reason": "Reserved for the original NorChain 1.0 network until its state has been recovered and its future decided."
+  },
+  {
+    "chainId": 7171,
+    "usedFor": "Example configuration in the wallet extraction guides",
+    "registeredTo": "Bitrock Mainnet",
+    "reason": "Belongs to another public network."
+  },
+  {
+    "chainId": 885824,
+    "usedFor": "Earlier explorer and token list configuration",
+    "registeredTo": null,
+    "reason": "The explorer notes say that BitcoinBR used it before NorChain, and wallets still show that name."
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "networkId": "norchain-devnet",
+  "displayName": "NorChain Devnet",
+  "status": "draft",
+  "revision": 1,
+  "nativeCurrency": { "name": "NOR", "symbol": "NOR", "decimals": 18 },
+  "chainId": null,
+  "genesisHash": null,
+  "forks": null,
+  "feeModel": null,
+  "contracts": null,
+  "endpoints": null
+}

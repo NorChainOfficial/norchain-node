@@ -1,0 +1,71 @@
+{
+  "manifest": {
+    "chainId": 424242,
+    "contracts": [
+      {
+        "address": "0x5aAeb6053F3E94C9b9A09f33669435E7Ef1BeAed",
+        "codeHash": "0xbc36789e7a1e281436464229828f817d6612f7b477d66591ff96a9e064bcc98a",
+        "name": "example"
+      }
+    ],
+    "displayName": "NorChain Example",
+    "endpoints": {
+      "explorer": [],
+      "rpcHttp": [
+        "https://rpc.example.org"
+      ],
+      "rpcWs": [
+        "wss://ws.example.org"
+      ]
+    },
+    "feeModel": {
+      "baseFeeChangeDenominator": 8,
+      "elasticityMultiplier": 2,
+      "initialBaseFeeWei": "1000000000",
+      "minBaseFeeWei": "0",
+      "type": "eip1559"
+    },
+    "forks": [
+      {
+        "activation": {
+          "block": 0
+        },
+        "name": "berlin"
+      },
+      {
+        "activation": {
+          "block": 0
+        },
+        "name": "london"
+      },
+      {
+        "activation": {
+          "timestamp": 0
+        },
+        "name": "shanghai"
+      }
+    ],
+    "genesisHash": "0xabababababababababababababababababababababababababababababababab",
+    "nativeCurrency": {
+      "decimals": 18,
+      "name": "NOR",
+      "symbol": "NOR"
+    },
+    "networkId": "norchain-example",
+    "revision": 1,
+    "schemaVersion": 1,
+    "status": "active"
+  },
+  "signatures": [
+    {
+      "algorithm": "ed25519",
+      "publicKey": "d75a980182b10ab7d54bfed3c964073a0ee172f3daa62325af021a68f707511a",
+      "signature": "901e6f7bd69ec421b71a62ac3b2a22b5cb12e5c62f07b3caff8a096a23490af9bbde80841dfac938b7653e708c9e78390a1ba3ecc8941928b603af540b3d1c04"
+    },
+    {
+      "algorithm": "ed25519",
+      "publicKey": "3d4017c3e843895a92b70aa74d1b7ebc9c982ccf2ec4968cc0cd55f12af4660c",
+      "signature": "e8163b4672a8694d9f6d18945d2780829ecd239c4d8ea27b2fefb34d95a3b519f3dee71a47e34089d8a79e43642cce9ae008deddcc8bcdb7d9287db1c7f3e708"
+    }
+  ]
+}
